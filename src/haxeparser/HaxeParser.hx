@@ -886,7 +886,7 @@ class HaxeParser extends hxparse.Parser<HaxeTokenSource, Token> implements hxpar
 					return EImport (acc, INormal);
 			}
 		}
-		unexpected();
+		return unexpected();
 	}
 
 	function parseImport(p1:Position) {
